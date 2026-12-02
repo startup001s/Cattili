@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#F8FAFC] text-[#062C2B] antialiased selection:bg-[#062C2B] selection:text-white overflow-x-hidden;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Treasury Ledger Subtle Cross-Grid */
+.treasury-grid {
+  background-color: #F8FAFC;
+  background-image: radial-gradient(rgba(6, 44, 43, 0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Elevated Cash Flow Card */
+.ledger-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(6, 44, 43, 0.1);
+  box-shadow: 0 14px 30px -10px rgba(6, 44, 43, 0.07);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ledger-card:hover {
+  transform: translateY(-4px);
+  border-color: #059669;
+  box-shadow: 0 22px 44px -12px rgba(5, 150, 105, 0.16);
+}
+
+/* Collection Sequence Sweep Animation */
+@keyframes cash-sweep {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(220%); }
+}
+
+.animate-cash-sweep {
+  animation: cash-sweep 1.4s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: #94A3B8;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #062C2B;
+}
